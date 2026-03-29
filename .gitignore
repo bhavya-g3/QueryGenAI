@@ -1,0 +1,35 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+*.env
+
+# Large or unwanted project files
+using_api.ipynb
+nl_to_sql.py
+chroma_db/
+models/
+test/
+*.db
+*.sqlite
+*.sqlite3
+
+# VSCode
+.vscode/
+
+# Streamlit logs
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
